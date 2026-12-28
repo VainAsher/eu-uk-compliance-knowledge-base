@@ -14,7 +14,7 @@ Confidence: evidence sufficiency — `High` · `Medium` · `Low`
 | ID | Title | Topic | Tier | Jurisdiction | Version | Status | Confidence | Path |
 |----|-------|-------|------|--------------|---------|--------|-----------|------|
 | gdpr-foundations | GDPR: Foundations & Core Principles | GDPR (EU) | 1 | EU | 1.0.0 | approved | High | `docs/01-gdpr/gdpr-foundations.md` |
-| uk-gdpr-foundations | UK GDPR: Foundations & Divergence from the EU GDPR | UK GDPR | 1 | UK | 1.0.0 | approved | High | `docs/02-uk-gdpr/uk-gdpr-foundations.md` |
+| uk-gdpr-foundations | UK GDPR: Foundations & Divergence from the EU GDPR | UK GDPR | 1 | UK | 1.0.1 | approved | High | `docs/02-uk-gdpr/uk-gdpr-foundations.md` |
 | eprivacy-foundations | ePrivacy: Foundations, Cookies & Electronic Communications | ePrivacy | 1 | EU, UK | 1.0.0 | approved | High | `docs/03-eprivacy/eprivacy-foundations.md` |
 | privacy-engineering-foundations | Privacy Engineering: Foundations, DPbDD | Privacy Engineering | 1 | EU, UK | 1.0.0 | approved | High | `docs/04-privacy-engineering/privacy-engineering-foundations.md` |
 | ai-act-foundations | EU AI Act: Foundations, Risk Tiers & Timeline | AI Act | 2 | EU | 1.1.0 | approved | High | `docs/05-ai-act/ai-act-foundations.md` |
@@ -23,16 +23,16 @@ Confidence: evidence sufficiency — `High` · `Medium` · `Low`
 | dsa-foundations | EU Digital Services Act: Foundations & Platform Obligations | Digital Services | 2 | EU | 1.0.0 | approved | High | `docs/08-digital-services/dsa-foundations.md` |
 | dma-foundations | EU Digital Markets Act: Foundations & Gatekeeper Obligations | Digital Markets | 2 | EU | 1.0.0 | approved | High | `docs/09-digital-markets/dma-foundations.md` |
 | nis2-foundations | NIS2 Directive: Foundations, Scope & Cybersecurity Obligations | NIS2 | 3 | EU | 1.0.0 | approved | High | `docs/10-nis2/nis2-foundations.md` |
-| dora-foundations | DORA: Foundations & Digital Operational Resilience for Finance | DORA | 3 | EU | 1.0.0 | approved | High | `docs/11-dora/dora-foundations.md` |
+| dora-foundations | DORA: Foundations & Digital Operational Resilience for Finance | DORA | 3 | EU | 1.0.1 | approved | High | `docs/11-dora/dora-foundations.md` |
 | cybersecurity-foundations | Cybersecurity: Foundations, Frameworks & Controls | Cybersecurity | 3 | EU, UK | 1.0.0 | approved | High | `docs/12-cybersecurity/cybersecurity-foundations.md` |
 | consumer-rights-foundations | Consumer Rights: Foundations (EU & UK) | Consumer Rights | 4 | EU, UK | 1.0.0 | approved | High | `docs/13-consumer-rights/consumer-rights-foundations.md` |
-| cloud-hosting-foundations | Cloud Hosting: Compliance Foundations | Cloud Hosting | 4 | EU, UK | 1.0.0 | approved | Medium | `docs/14-cloud-hosting/cloud-hosting-foundations.md` |
+| cloud-hosting-foundations | Cloud Hosting: Compliance Foundations | Cloud Hosting | 4 | EU, UK | 1.0.1 | approved | Medium | `docs/14-cloud-hosting/cloud-hosting-foundations.md` |
 | game-hosting-foundations | Game Hosting: Compliance Foundations | Game Hosting | 4 | EU, UK | 1.0.0 | approved | Medium | `docs/15-game-hosting/game-hosting-foundations.md` |
 | compliance-operations-foundations | Compliance Operations: Running a Compliance Programme | Compliance Operations | 4 | EU, UK | 1.0.0 | approved | High | `docs/16-compliance-operations/compliance-operations-foundations.md` |
 | gdpr-transfers | GDPR: International Data Transfers (Chapter V) | GDPR (EU) | 1 | EU, UK | 1.0.0 | approved | High | `docs/01-gdpr/gdpr-transfers.md` |
 | duaa-2025-detail | Data (Use and Access) Act 2025: Detailed Analysis | UK GDPR | 1 | UK | 1.0.0 | approved | High | `docs/02-uk-gdpr/duaa-2025-detail.md` |
 | ai-act-high-risk | EU AI Act: High-Risk Systems & Conformity Assessment | AI Act | 2 | EU | 1.0.0 | approved | Medium | `docs/05-ai-act/ai-act-high-risk.md` |
-| cyber-resilience-act | EU Cyber Resilience Act: Product Cybersecurity Foundations | Cybersecurity | 3 | EU | 1.0.0 | approved | High | `docs/12-cybersecurity/cyber-resilience-act.md` |
+| cyber-resilience-act | EU Cyber Resilience Act: Product Cybersecurity Foundations | Cybersecurity | 3 | EU | 1.0.1 | approved | High | `docs/12-cybersecurity/cyber-resilience-act.md` |
 | dpia-methodology | Data Protection Impact Assessments: Methodology | Privacy Engineering | 1 | EU, UK | 1.0.0 | approved | High | `docs/04-privacy-engineering/dpia-methodology.md` |
 | ai-act-gpai | EU AI Act: General-Purpose AI Models & Systemic Risk | AI Act | 2 | EU | 1.0.0 | approved | High | `docs/05-ai-act/ai-act-gpai.md` |
 | digital-omnibus | The EU Digital Omnibus: Simplification Package (2025–2026) | ePrivacy | 2 | EU | 1.0.0 | approved | Medium | `docs/03-eprivacy/digital-omnibus.md` |
@@ -50,7 +50,7 @@ Confidence: evidence sufficiency — `High` · `Medium` · `Low`
 | dmcca-subscriptions | UK DMCCA 2024: Subscription Contracts Regime | Consumer Rights | 4 | UK | 1.0.0 | approved | High | `docs/13-consumer-rights/dmcca-subscriptions.md` |
 | ai-governance-iso-42001 | AI Governance: Implementing ISO/IEC 42001 (AI Management System) | AI Governance | 2 | EU, UK | 1.0.0 | approved | Medium | `docs/06-ai-governance/ai-governance-iso-42001.md` |
 | compliance-audit-methodology | Compliance Audit & Assurance Methodology | Compliance Operations | 4 | EU, UK | 1.0.0 | approved | High | `docs/16-compliance-operations/compliance-audit-methodology.md` |
-| cloud-shared-responsibility | Cloud Hosting: Shared-Responsibility Models & Assurance | Cloud Hosting | 4 | EU, UK | 1.0.0 | approved | Medium | `docs/14-cloud-hosting/cloud-shared-responsibility.md` |
+| cloud-shared-responsibility | Cloud Hosting: Shared-Responsibility Models & Assurance | Cloud Hosting | 4 | EU, UK | 1.0.1 | approved | Medium | `docs/14-cloud-hosting/cloud-shared-responsibility.md` |
 | gdpr-ropa | GDPR: Records of Processing Activities (Article 30) | GDPR (EU) | 3 | EU, UK | 1.0.0 | approved | High | `docs/01-gdpr/gdpr-ropa.md` |
 | pecr-detail | UK PECR: Marketing, Cookies & Enforcement in Depth | ePrivacy | 3 | UK | 1.0.0 | approved | High | `docs/03-eprivacy/pecr-detail.md` |
 | privacy-threat-modelling | Privacy Threat Modelling (LINDDUN) | Privacy Engineering | 3 | EU, UK | 1.0.0 | approved | High | `docs/04-privacy-engineering/privacy-threat-modelling.md` |
